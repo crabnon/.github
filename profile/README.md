@@ -9,3 +9,5 @@
   <a href="https://crabnon.org/people/">People</a> &nbsp; · &nbsp;
   <a href="https://crabnon.org/about/">About</a>
 </p>
+
+<p align="center"><a href="mailto:hello@crabnon.org">hello@crabnon.org</a></p>
